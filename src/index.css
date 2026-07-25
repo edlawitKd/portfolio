@@ -52,6 +52,6 @@
   }
 
   .hover-glow:hover {
-    box-shadow: 0 0 30px rgba(93, 3, 3, 0.548);
+    box-shadow: 0 0 30px rgba(139, 0, 0, 0.3);
   }
 }

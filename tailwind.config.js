@@ -8,9 +8,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#3e0f0f', // Dark Red
+        primary: '#8B0000', // Dark Red
         'primary-dark': '#5C0000',
-        'primary-light': '#c5abab',
+        'primary-light': '#A52A2A',
         dark: {
           DEFAULT: '#0A0A0A',
           100: '#1A1A1A',
