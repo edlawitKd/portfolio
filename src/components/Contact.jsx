@@ -16,9 +16,10 @@ const Contact = () => {
     
     // Get Formspree ID from environment variables
     const formspreeId = import.meta.env.VITE_FORMSPREE_ID;
+    const formUrl = `https://formspree.io/f/${formspreeId}`;
 
     try {
-      const response = await fetch(`https://formspree.io/f/${formspreeId}`, {
+      const response = await fetch(formUrl, {
         method: 'POST',
         body: formData,
         headers: {
@@ -35,6 +36,7 @@ const Contact = () => {
         setTimeout(() => setSubmitStatus(null), 5000);
       }
     } catch (error) {
+      console.error('Form submission error:', error);
       setSubmitStatus('error');
       setTimeout(() => setSubmitStatus(null), 5000);
     }
